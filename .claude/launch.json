@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mobilya-3d",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-u", "-c", "import os, sys, runpy; sys.argv = ['http.server', os.environ.get('PORT', '5173'), '--bind', '127.0.0.1']; runpy.run_module('http.server', run_name='__main__')"],
+      "port": 5173
+    }
+  ]
+}

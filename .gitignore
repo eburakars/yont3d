@@ -1,3 +1,6 @@
-.claude/
+# .claude/ içinden yalnızca proje skill'leri ve sunucu ayarı paylaşılır
+.claude/*
+!.claude/skills/
+!.claude/launch.json
 __pycache__/
 *.pyc
